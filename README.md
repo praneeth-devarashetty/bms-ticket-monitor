@@ -23,7 +23,7 @@ A self-hosted **Python + SQLite** watchlist monitor for BookMyShow with a clean 
   - **Telegram Channel Auto-Post**: Sends alerts via the Telegram Bot API with inline **Open in BookMyShow** and optional **Discussion / Feedback** buttons.
   - **ntfy Mobile Push**: High-priority lock-screen notifications over mobile data with one-tap deep links via the companion Android app.
 - **Self-Hosted Web Dashboard**
-  - Manage watches, theatre/screen catalogs, filters, and notification settings in a responsive Apple-style clear glass UI.
+  - Manage watches, **City Catalog & Quick Pick** (preloaded from `data/*.json`), **Preview Seats**, and notification settings in a responsive Apple-style clear glass UI.
 
 ---
 
@@ -39,7 +39,16 @@ A self-hosted **Python + SQLite** watchlist monitor for BookMyShow with a clean 
 
 ## Quick Setup
 
-### 1. Start the Local Web Dashboard
+### 1. Install Optional Dependencies & Start the Dashboard
+The core server, SQLite persistence, Telegram Bot API sender, and `ntfy` sender use only Python's standard library. For **Windows timezone support** and **live seat-layout parsing / Cloudflare 403 fallback**, install:
+
+```bash
+pip install playwright tzdata
+playwright install chromium
+```
+
+Then start the web dashboard:
+
 ```bash
 python app.py
 ```
@@ -76,7 +85,7 @@ python app.py --host 127.0.0.1 --port 8765 --db data/monitor.db
 | **Theatre** | Pick one or more theatres from the synced catalog |
 | **Screen** | Physical screen names (`SCREEN 6`, `SCREEN 4`, `Dolby Cinema`, etc.) |
 | **Showtime (IST)** | Exact time (`07:30 PM`, `19:30`) or range (`18:00-22:00`) |
-| **Row Zone** | `All Rows`, `Top 65%`, `Top 50%`, `Top 35%`, `Middle`, or custom (`A, C-F`) |
+| **Row Zone** | `Top 50%` (default), `Top 65%`, `Top 35%`, `Middle`, `All Rows`, or custom (`A, C-F`) |
 | **Seat Range** | Numeric seat range (e.g., `5-15`) |
 | **Consecutive Seats** | Minimum adjacent open seats in the same row |
 
@@ -92,6 +101,7 @@ python app.py --host 127.0.0.1 --port 8765 --db data/monitor.db
 ├── db.py                 # SQLite persistence layer (settings, watches, catalog, alerts)
 ├── notifier.py           # ntfy & Telegram Bot API notification senders
 ├── export_catalog.py     # Theatre/screen catalog export helper
+├── sync_screens.ps1      # PowerShell helper to sync theatre screen mappings
 ├── verify_flow.py        # Automated end-to-end verification suite
 ├── static/               # Web dashboard (index.html, app.js, style.css)
 ├── android/              # Android companion app source & signed APK

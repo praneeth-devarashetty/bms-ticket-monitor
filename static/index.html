@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookMyShow Ticket Monitor</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-dot"></div>
+      <div>
+        <h1>BookMyShow Ticket Monitor</h1>
+        <p class="subtitle">Local SQLite watchlist &middot; High-priority ntfy Android alerts</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span id="server-clock" class="clock-pill">--:--:-- IST</span>
+      <button id="btn-check-all" class="btn btn-secondary">Check All Now</button>
+      <button id="btn-test-ntfy" class="btn btn-primary">Send Test Notification</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="toast" class="toast hidden"></div>
+
+    <!-- Settings Panel -->
+    <section class="card">
+      <div class="card-header">
+        <h2>Monitor &amp; ntfy Settings</h2>
+        <span class="hint">Saved in SQLite &middot; survives restarts</span>
+      </div>
+      <form id="settings-form" class="grid-form">
+        <label>
+          <span>Poll Interval (seconds)</span>
+          <input type="number" id="set-interval" min="5" max="3600" value="60" required />
+        </label>
+        <label>
+          <span>ntfy Server URL</span>
+          <input type="url" id="set-ntfy-server" placeholder="https://ntfy.sh" required />
+        </label>
+        <label>
+          <span>ntfy Topic (subscribe in ntfy app)</span>
+          <input type="text" id="set-ntfy-topic" placeholder="e.g. bms-alerts-yourname" />
+        </label>
+        <label>
+          <span>ntfy Priority</span>
+          <select id="set-ntfy-priority">
+            <option value="5">5 &mdash; Max / Urgent (recommended)</option>
+            <option value="4">4 &mdash; High</option>
+            <option value="3">3 &mdash; Default</option>
+          </select>
+        </label>
+        <label>
+          <span>ntfy Token (optional, for private topics)</span>
+          <input type="password" id="set-ntfy-token" placeholder="tk_..." autocomplete="off" />
+        </label>
+        <label>
+          <span>BookMyShow Cookie (optional, if 403/Cloudflare)</span>
+          <input type="password" id="set-cookie" placeholder="Optional browser Cookie header" autocomplete="off" />
+        </label>
+        <label>
+          <span>Browser CDP URL (optional, e.g. http://127.0.0.1:9222)</span>
+          <input type="text" id="set-cdp-url" placeholder="http://127.0.0.1:9222" autocomplete="off" />
+        </label>
+        <div class="full-width watch-options-box">
+          <label class="check-item">
+            <input type="checkbox" id="set-telegram-enabled" />
+            <span>Enable Telegram Channel Auto-Post for all alerts (100% Free)</span>
+          </label>
+          <div class="grid-form">
+            <label>
+              <span>Telegram Bot Token (from @BotFather)</span>
+              <input type="password" id="set-telegram-token" placeholder="1234567890:AAH..." autocomplete="off" />
+            </label>
+            <label>
+              <span>Telegram Channel @username or Chat ID</span>
+              <input type="text" id="set-telegram-chat-id" placeholder="@ShowtimeDropAlerts or -100..." autocomplete="off" />
+            </label>
+            <label class="full-width">
+              <span>Discussion / Feedback Group Invite Link (optional button on every post)</span>
+              <input type="text" id="set-telegram-discussion-url" placeholder="https://t.me/+... (from Manage Group -> Invite links)" autocomplete="off" />
+            </label>
+          </div>
+        </div>
+        <div class="form-actions full-width">
+          <button type="submit" class="btn btn-primary">Save Settings</button>
+          <button type="button" id="btn-test-ntfy-inline" class="btn btn-secondary">Send Test Notification</button>
+          <button type="button" id="btn-test-telegram" class="btn btn-secondary">Send Test Telegram Post</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- City Catalog Sync Panel -->
+    <section class="card">
+      <div class="card-header">
+        <h2>City Catalog &amp; Quick Pick</h2>
+        <span id="catalog-synced-at" class="hint">Not synced yet</span>
+      </div>
+      <div class="catalog-toolbar">
+        <select id="cat-city">
+          <option value="hyderabad">Hyderabad</option>
+          <option value="bengaluru">Bengaluru</option>
+          <option value="mumbai">Mumbai</option>
+          <option value="delhi-ncr">Delhi-NCR</option>
+          <option value="chennai">Chennai</option>
+          <option value="pune">Pune</option>
+          <option value="kolkata">Kolkata</option>
+        </select>
+        <button type="button" id="btn-sync-city" class="btn btn-primary">Sync City Data</button>
+      </div>
+      <div class="catalog-picks">
+        <label>
+          <span>Active Movies (<span id="cat-movie-count">0</span>)</span>
+          <select id="cat-movie-select">
+            <option value="">-- Select a synced movie --</option>
+          </select>
+        </label>
+        <label>
+          <span>Theatres (<span id="cat-theatre-count">0</span>) &mdash; <span id="w-theatres-selected-count">All theatres</span></span>
+          <div class="theatre-screen-row">
+            <select id="cat-theatre-select">
+              <option value="">-- All theatres (pick to add) --</option>
+            </select>
+            <button type="button" id="btn-clear-theatres" class="btn btn-secondary btn-sm">All Theatres</button>
+          </div>
+        </label>
+        <label>
+          <span>Select Screen(s) (in selected theatre)</span>
+          <div class="theatre-screen-row">
+            <select id="w-screen-select">
+              <option value="">-- All screens (pick to add) --</option>
+            </select>
+            <button type="button" id="btn-clear-screens" class="btn btn-secondary btn-sm">All Screens</button>
+            <button type="button" id="btn-sync-screens" class="btn btn-secondary btn-sm">Sync Screens</button>
+          </div>
+        </label>
+      </div>
+      <div id="w-selected-theatres-chips" class="chips" style="margin-top:8px"></div>
+      <div id="w-selected-screens-chips" class="chips" style="margin-top:6px"></div>
+      <div class="manual-movie-row">
+        <input type="text" id="manual-movie-name" placeholder="Movie name (e.g. Pushpa 2)" />
+        <input type="url" id="manual-movie-url" placeholder="Paste BookMyShow movie/buytickets URL" />
+        <button type="button" id="btn-save-movie" class="btn btn-secondary">Save Movie</button>
+      </div>
+    </section>
+
+    <!-- Add Watch Panel -->
+    <section class="card">
+      <div class="card-header">
+        <h2>Add to Watchlist</h2>
+        <span class="hint">Select a saved movie or paste any BookMyShow URL</span>
+      </div>
+      <form id="add-watch-form" class="grid-form">
+        <label class="full-width">
+          <span>Select Movie (from saved list)</span>
+          <select id="w-movie-select">
+            <option value="">-- Choose a saved movie (or paste URL below) --</option>
+          </select>
+        </label>
+        <label class="full-width">
+          <span>BookMyShow URL *</span>
+          <div class="url-row">
+            <input type="url" id="w-url" required
+              placeholder="https://in.bookmyshow.com/movies/HYD/seat-layout/ET00491771/PRHN/259279/20261216" />
+            <button type="button" id="btn-preview-url" class="btn btn-secondary">Preview Seats</button>
+          </div>
+        </label>
+        <label>
+          <span>Custom Label (optional)</span>
+          <input type="text" id="w-label" placeholder="e.g. IMAX Evening Show" />
+        </label>
+        <div class="full-width date-picker-box">
+          <div class="theatre-picker-head">
+            <span class="box-title">Dates to Monitor (<span id="w-dates-selected-label">All dates</span>)</span>
+            <div class="theatre-picker-controls">
+              <input type="date" id="w-date-custom" />
+              <button type="button" id="btn-add-custom-date" class="btn btn-secondary btn-sm">+ Date</button>
+              <button type="button" id="btn-clear-dates" class="btn btn-secondary btn-sm">All Dates</button>
+            </div>
+          </div>
+          <div id="w-date-pills" class="date-pills-row"></div>
+        </div>
+        <input type="hidden" id="w-screen" />
+        <label>
+          <span>Showtime Filter IST (optional)</span>
+          <input type="text" id="w-showtime" placeholder="e.g. 07:30 PM or 18:00-22:00" />
+        </label>
+        <label>
+          <span>Row Zone Preset</span>
+          <select id="w-row-zone">
+            <option value="top_50" selected>Top 50% (Far from Screen)</option>
+            <option value="top_65">Top 65% (Upper Two-Thirds)</option>
+            <option value="top_35">Top 35% (Back Rows Only)</option>
+            <option value="middle">Middle Rows (30%–70%)</option>
+            <option value="all">All Rows (Entire Hall)</option>
+            <option value="custom">Custom Rows (A, A-N, etc.)</option>
+          </select>
+        </label>
+        <label>
+          <span>Custom Row Filter (optional)</span>
+          <input type="text" id="w-rows" placeholder="e.g. G-J or G, H, J" />
+        </label>
+        <label>
+          <span>Seat Range Filter (optional)</span>
+          <input type="text" id="w-seat-range" placeholder="e.g. 5-15" />
+        </label>
+        <label>
+          <span>Min Consecutive Seats</span>
+          <input type="number" id="w-min-consec" min="1" max="20" value="2" />
+        </label>
+        <div class="full-width watch-options-box">
+          <span class="box-title">Alert Triggers</span>
+          <div class="checkbox-grid">
+            <label class="check-item">
+              <input type="checkbox" id="w-watch-new-shows" checked />
+              <span>Alert when new shows / screens are added for this movie</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" id="w-watch-reopened" checked />
+              <span>Alert when sold-out shows reopen for booking</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" id="w-watch-single-seat" />
+              <span>Alert if even 1 seat becomes available in target row(s)</span>
+            </label>
+          </div>
+        </div>
+        <div class="form-actions full-width">
+          <button type="submit" class="btn btn-primary">+ Add Watch</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Watchlist -->
+    <section class="card">
+      <div class="card-header">
+        <h2>Watchlist (<span id="watch-count">0</span>)</h2>
+        <span class="hint">Auto-refreshes every 10s</span>
+      </div>
+      <div id="watchlist-container" class="watchlist"></div>
+    </section>
+
+    <!-- Recent Alerts -->
+    <section class="card">
+      <div class="card-header">
+        <h2>Recent Alerts (<span id="alert-count">0</span>)</h2>
+        <span class="hint">Deduplicated in SQLite &middot; includes Open in BookMyShow link</span>
+      </div>
+      <div id="alerts-container" class="alerts-list"></div>
+    </section>
+  </main>
+
+  <!-- Seat Layout Preview Modal -->
+  <div id="seat-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" onclick="closeSeatModal()"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h3 id="seat-modal-title">Seat Layout Preview</h3>
+          <p id="seat-modal-sub" class="hint"></p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" onclick="closeSeatModal()">Close</button>
+      </div>
+      <div id="seat-modal-body" class="seat-map-wrap"></div>
+      <div class="modal-foot">
+        <span id="seat-modal-selected" class="hint">Click row labels to select target rows</span>
+        <button type="button" id="btn-apply-rows" class="btn btn-primary btn-sm">Apply Rows to Form</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

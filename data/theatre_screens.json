@@ -1,0 +1,284 @@
+{
+  "AACN": [
+    {
+      "screen_name": "INFINITY VISION DOLBY ATMOS",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 1",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 2",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 3",
+      "tier": "Normal"
+    },
+    {
+      "screen_name": "SCREEN 4",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 6",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "VIP SCREEN",
+      "tier": "Normal"
+    }
+  ],
+  "ACAS": [
+    {
+      "screen_name": "LASER DOLBY DIGITAL 7.1",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "LED SCREEN DOLBY ATMOS",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 1",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 2",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 3",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 4",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 5",
+      "tier": "Premium"
+    }
+  ],
+  "ACEV": [
+    {
+      "screen_name": "4K",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "4K ATMOS",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 1",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 2",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 3",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 4",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 5",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 6 EPIQ",
+      "tier": "Premium"
+    }
+  ],
+  "ACPM": [
+    {
+      "screen_name": "1:LAXMIKALA",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "2:SHASHIKALA",
+      "tier": "Normal"
+    },
+    {
+      "screen_name": "3:CHANDRAKALA",
+      "tier": "Normal"
+    }
+  ],
+  "ALUC": [
+    {
+      "screen_name": "SCREEN 1",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 2",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 3",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 4",
+      "tier": "Premium"
+    }
+  ],
+  "AMBH": [
+    {
+      "screen_name": "AMB LUXE",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "BARCO FLAGSHIP  DOLBY ATMOS",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 1",
+      "tier": "Normal"
+    },
+    {
+      "screen_name": "SCREEN 2",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 3",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 4",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 5",
+      "tier": "Normal"
+    },
+    {
+      "screen_name": "SCREEN 6",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 7",
+      "tier": "Premium"
+    }
+  ],
+  "APNS": [
+    {
+      "screen_name": "Infinity Vision Dolby Atmos",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 1",
+      "tier": "Normal"
+    },
+    {
+      "screen_name": "SCREEN 2",
+      "tier": "Normal"
+    },
+    {
+      "screen_name": "SCREEN 3",
+      "tier": "Normal"
+    },
+    {
+      "screen_name": "SCREEN 4",
+      "tier": "Normal"
+    },
+    {
+      "screen_name": "SCREEN 6",
+      "tier": "Normal"
+    },
+    {
+      "screen_name": "SCREEN 7",
+      "tier": "Normal"
+    }
+  ],
+  "ARMH": [
+    {
+      "screen_name": "2K",
+      "tier": "Normal"
+    }
+  ],
+  "ASHN": [
+    {
+      "screen_name": "4K DOLBY 7.1",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 1",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 3",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 4",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 5",
+      "tier": "Premium"
+    }
+  ],
+  "PRHN": [
+    {
+      "screen_name": "SCREEN 1",
+      "tier": "Normal"
+    },
+    {
+      "screen_name": "SCREEN 2",
+      "tier": "Normal"
+    },
+    {
+      "screen_name": "SCREEN 3",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 4",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "SCREEN 5",
+      "tier": "Normal"
+    },
+    {
+      "screen_name": "SCREEN 6",
+      "tier": "Premium"
+    },
+    {
+      "screen_name": "Standard",
+      "tier": "Normal"
+    }
+  ],
+  "PTTH": [
+    {
+      "screen_name": "Alankar 028",
+      "tier": "Normal"
+    }
+  ],
+  "SUDA": [
+    {
+      "screen_name": "4K DOLBY ATMOS",
+      "tier": "Premium"
+    }
+  ],
+  "TVHY": [
+    {
+      "screen_name": "DOLBY 7.1 EXTREME",
+      "tier": "Normal"
+    }
+  ],
+  "ARTH": [
+    {
+      "screen_name": "Aradhana Theatre",
+      "tier": "Normal"
+    }
+  ],
+  "ARJU": [
+    {
+      "screen_name": "Arjun 70MM 052",
+      "tier": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,948 @@
+[
+  {
+    "venue_code": "ACAS",
+    "name": "AAA Cinemas: Ameerpet",
+    "slug": "aaa-cinemas-ameerpet",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/aaa-cinemas-ameerpet/buytickets/ACAS",
+    "screens": [
+      {
+        "screen_name": "LASER DOLBY DIGITAL 7.1",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "LED SCREEN DOLBY ATMOS",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 1",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 2",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 3",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 4",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 5",
+        "tier": "Premium"
+      }
+    ]
+  },
+  {
+    "venue_code": "ALUC",
+    "name": "ALLU Cinemas: Kokapet",
+    "slug": "allu-cinemas-kokapet",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/allu-cinemas-kokapet/buytickets/ALUC",
+    "screens": [
+      {
+        "screen_name": "SCREEN 1",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 2",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 3",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 4",
+        "tier": "Premium"
+      }
+    ]
+  },
+  {
+    "venue_code": "AMBH",
+    "name": "AMB Cinemas: Gachibowli",
+    "slug": "amb-cinemas-gachibowli",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/amb-cinemas-gachibowli/buytickets/AMBH",
+    "screens": [
+      {
+        "screen_name": "AMB LUXE",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "BARCO FLAGSHIP  DOLBY ATMOS",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 1",
+        "tier": "Normal"
+      },
+      {
+        "screen_name": "SCREEN 2",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 3",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 4",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 5",
+        "tier": "Normal"
+      },
+      {
+        "screen_name": "SCREEN 6",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 7",
+        "tier": "Premium"
+      }
+    ]
+  },
+  {
+    "venue_code": "ACEV",
+    "name": "ART CINEMAS: Vanasthalipuram",
+    "slug": "art-cinemas-vanasthalipuram",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/art-cinemas-vanasthalipuram/buytickets/ACEV",
+    "screens": [
+      {
+        "screen_name": "4K",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "4K ATMOS",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 1",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 2",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 3",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 4",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 5",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 6 EPIQ",
+        "tier": "Premium"
+      }
+    ]
+  },
+  {
+    "venue_code": "PTTH",
+    "name": "Alankar (Pratap Theatre): Langer House",
+    "slug": "alankar-pratap-theatre-langer-house",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/alankar-pratap-theatre-langer-house/buytickets/PTTH",
+    "screens": [
+      {
+        "screen_name": "Alankar 028",
+        "tier": "Normal"
+      }
+    ]
+  },
+  {
+    "venue_code": "AACN",
+    "name": "Aparna Cinemas: Nallagandla",
+    "slug": "aparna-cinemas-nallagandla",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/aparna-cinemas-nallagandla/buytickets/AACN",
+    "screens": [
+      {
+        "screen_name": "INFINITY VISION DOLBY ATMOS",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 1",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 2",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 3",
+        "tier": "Normal"
+      },
+      {
+        "screen_name": "SCREEN 4",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 6",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "VIP SCREEN",
+        "tier": "Normal"
+      }
+    ]
+  },
+  {
+    "venue_code": "APNS",
+    "name": "Aparna Cinemas: Shamshabad",
+    "slug": "aparna-cinemas-shamshabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/aparna-cinemas-shamshabad/buytickets/APNS",
+    "screens": [
+      {
+        "screen_name": "Infinity Vision Dolby Atmos",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 1",
+        "tier": "Normal"
+      },
+      {
+        "screen_name": "SCREEN 2",
+        "tier": "Normal"
+      },
+      {
+        "screen_name": "SCREEN 3",
+        "tier": "Normal"
+      },
+      {
+        "screen_name": "SCREEN 4",
+        "tier": "Normal"
+      },
+      {
+        "screen_name": "SCREEN 6",
+        "tier": "Normal"
+      },
+      {
+        "screen_name": "SCREEN 7",
+        "tier": "Normal"
+      }
+    ]
+  },
+  {
+    "venue_code": "ARTH",
+    "name": "Aradhana Theatre: Hyderabad",
+    "slug": "aradhana-theatre-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/aradhana-theatre-hyderabad/buytickets/ARTH",
+    "screens": [
+      {
+        "screen_name": "Aradhana Theatre",
+        "tier": "Normal"
+      }
+    ]
+  },
+  {
+    "venue_code": "ARJU",
+    "name": "Arjun 70MM: Kukatpally",
+    "slug": "arjun-70mm-kukatpally",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/arjun-70mm-kukatpally/buytickets/ARJU",
+    "screens": [
+      {
+        "screen_name": "Arjun 70MM 052",
+        "tier": "Normal"
+      }
+    ]
+  },
+  {
+    "venue_code": "ASHN",
+    "name": "Asian Cinemart: RC Puram",
+    "slug": "asian-cinemart-rc-puram",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/asian-cinemart-rc-puram/buytickets/ASHN",
+    "screens": [
+      {
+        "screen_name": "4K DOLBY 7.1",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 1",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 3",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 4",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 5",
+        "tier": "Premium"
+      }
+    ]
+  },
+  {
+    "venue_code": "CPHY",
+    "name": "Asian Cineplanet Multiplex: Kompally",
+    "slug": "asian-cineplanet-multiplex-kompally",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/asian-cineplanet-multiplex-kompally/buytickets/CPHY",
+    "screens": []
+  },
+  {
+    "venue_code": "ASJY",
+    "name": "Asian Jyothi: RC Puram",
+    "slug": "asian-jyothi-rc-puram",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/asian-jyothi-rc-puram/buytickets/ASJY",
+    "screens": []
+  },
+  {
+    "venue_code": "ACPM",
+    "name": "Asian Lakshmikala Cinepride: Moosapet",
+    "slug": "asian-lakshmikala-cinepride-moosapet",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/asian-lakshmikala-cinepride-moosapet/buytickets/ACPM",
+    "screens": [
+      {
+        "screen_name": "1:LAXMIKALA",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "2:SHASHIKALA",
+        "tier": "Normal"
+      },
+      {
+        "screen_name": "3:CHANDRAKALA",
+        "tier": "Normal"
+      }
+    ]
+  },
+  {
+    "venue_code": "AMCA",
+    "name": "Asian M Cube Mall: Attapur",
+    "slug": "asian-m-cube-mall-attapur",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/asian-m-cube-mall-attapur/buytickets/AMCA",
+    "screens": []
+  },
+  {
+    "venue_code": "SNKH",
+    "name": "Asian Mukta A2 Sensation Cinema: Kairathabad",
+    "slug": "asian-mukta-a2-sensation-cinema-kairathabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/asian-mukta-a2-sensation-cinema-kairathabad/buytickets/SNKH",
+    "screens": []
+  },
+  {
+    "venue_code": "AMCM",
+    "name": "Asian Mukund Cinema: Medchal",
+    "slug": "asian-mukund-cinema-medchal",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/asian-mukund-cinema-medchal/buytickets/AMCM",
+    "screens": []
+  },
+  {
+    "venue_code": "ARMH",
+    "name": "Asian Radhika Multiplex: ECIL",
+    "slug": "asian-radhika-multiplex-ecil",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/asian-radhika-multiplex-ecil/buytickets/ARMH",
+    "screens": [
+      {
+        "screen_name": "2K",
+        "tier": "Normal"
+      }
+    ]
+  },
+  {
+    "venue_code": "ARYH",
+    "name": "Asian Rajya Lakshmi: Uppal",
+    "slug": "asian-rajya-lakshmi-uppal",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/asian-rajya-lakshmi-uppal/buytickets/ARYH",
+    "screens": []
+  },
+  {
+    "venue_code": "ACHI",
+    "name": "Asian Sha & Shahensha: Chintal",
+    "slug": "asian-sha-shahensha-chintal",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/asian-sha-shahensha-chintal/buytickets/ACHI",
+    "screens": []
+  },
+  {
+    "venue_code": "SPCB",
+    "name": "Asian Super Cinema: Balapur",
+    "slug": "asian-super-cinema-balapur",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/asian-super-cinema-balapur/buytickets/SPCB",
+    "screens": []
+  },
+  {
+    "venue_code": "TRHY",
+    "name": "Asian Tarakarama Cineplex: Kachiguda",
+    "slug": "asian-tarakarama-cineplex-kachiguda",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/asian-tarakarama-cineplex-kachiguda/buytickets/TRHY",
+    "screens": []
+  },
+  {
+    "venue_code": "HMHD",
+    "name": "BR Hitech 70mm: Madhapur",
+    "slug": "br-hitech-70mm-madhapur",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/br-hitech-70mm-madhapur/buytickets/HMHD",
+    "screens": []
+  },
+  {
+    "venue_code": "BRKH",
+    "name": "Bhramaramba 70MM A/C 4K Dolby: Kukatpally",
+    "slug": "bhramaramba-70mm-a-c-4k-dolby-kukatpally",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/bhramaramba-70mm-a-c-4k-dolby-kukatpally/buytickets/BRKH",
+    "screens": []
+  },
+  {
+    "venue_code": "BJNG",
+    "name": "Bhujanga 70MM: Jeedimetla",
+    "slug": "bhujanga-70mm-jeedimetla",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/bhujanga-70mm-jeedimetla/buytickets/BJNG",
+    "screens": []
+  },
+  {
+    "venue_code": "CPLK",
+    "name": "CONNPLEX Luxuriance Cinemas: Mpm Mall, Banjara Hil",
+    "slug": "connplex-luxuriance-cinemas-mpm-mall-banjara-hil",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/connplex-luxuriance-cinemas-mpm-mall-banjara-hil/buytickets/CPLK",
+    "screens": []
+  },
+  {
+    "venue_code": "CPCL",
+    "name": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+    "slug": "cinepolis-ccpl-mall-malkajgiri-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/cinepolis-ccpl-mall-malkajgiri-hyderabad/buytickets/CPCL",
+    "screens": []
+  },
+  {
+    "venue_code": "ABCS",
+    "name": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+    "slug": "cinepolis-dsl-virtue-mall-uppal-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/cinepolis-dsl-virtue-mall-uppal-hyderabad/buytickets/ABCS",
+    "screens": []
+  },
+  {
+    "venue_code": "CPMH",
+    "name": "Cinepolis: Lulu Mall, Hyderabad",
+    "slug": "cinepolis-lulu-mall-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/cinepolis-lulu-mall-hyderabad/buytickets/CPMH",
+    "screens": []
+  },
+  {
+    "venue_code": "CMMA",
+    "name": "Cinepolis: Mantra Mall, Attapur",
+    "slug": "cinepolis-mantra-mall-attapur",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/cinepolis-mantra-mall-attapur/buytickets/CMMA",
+    "screens": []
+  },
+  {
+    "venue_code": "STHD",
+    "name": "Cinepolis: Sudha Cinemas, Hyderabad",
+    "slug": "cinepolis-sudha-cinemas-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/cinepolis-sudha-cinemas-hyderabad/buytickets/STHD",
+    "screens": []
+  },
+  {
+    "venue_code": "CTNR",
+    "name": "Cinepolis: TNR North City, Suchitra, Hyderabad",
+    "slug": "cinepolis-tnr-north-city-suchitra-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/cinepolis-tnr-north-city-suchitra-hyderabad/buytickets/CTNR",
+    "screens": []
+  },
+  {
+    "venue_code": "CVMU",
+    "name": "Cineverse Multiplex: Uppal",
+    "slug": "cineverse-multiplex-uppal",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/cineverse-multiplex-uppal/buytickets/CVMU",
+    "screens": []
+  },
+  {
+    "venue_code": "DVRR",
+    "name": "Devi 70MM 4K Laser & Dolby Atmos: RTC X Roads",
+    "slug": "devi-70mm-4k-laser-dolby-atmos-rtc-x-roads",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/devi-70mm-4k-laser-dolby-atmos-rtc-x-roads/buytickets/DVRR",
+    "screens": []
+  },
+  {
+    "venue_code": "GPRH",
+    "name": "GPR Multiplex: Nizampet, Hyderabad",
+    "slug": "gpr-multiplex-nizampet-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/gpr-multiplex-nizampet-hyderabad/buytickets/GPRH",
+    "screens": []
+  },
+  {
+    "venue_code": "GOKU",
+    "name": "Gokul 70MM 4K DTS: Erragadda",
+    "slug": "gokul-70mm-4k-dts-erragadda",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/gokul-70mm-4k-dts-erragadda/buytickets/GOKU",
+    "screens": []
+  },
+  {
+    "venue_code": "INHY",
+    "name": "INOX GVK One, Banjara Hills: Hyderabad",
+    "slug": "inox-gvk-one-banjara-hills-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/inox-gvk-one-banjara-hills-hyderabad/buytickets/INHY",
+    "screens": []
+  },
+  {
+    "venue_code": "AKYJ",
+    "name": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
+    "slug": "inox-ashoka-one-4k-laser-dolby-atmos-kukatpally",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/inox-ashoka-one-4k-laser-dolby-atmos-kukatpally/buytickets/AKYJ",
+    "screens": []
+  },
+  {
+    "venue_code": "IGMH",
+    "name": "INOX: GSM Mall, Hyderabad",
+    "slug": "inox-gsm-mall-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/inox-gsm-mall-hyderabad/buytickets/IGMH",
+    "screens": []
+  },
+  {
+    "venue_code": "INMH",
+    "name": "INOX: Maheshwari Parmeshwari Mall, Kachiguda",
+    "slug": "inox-maheshwari-parmeshwari-mall-kachiguda",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/inox-maheshwari-parmeshwari-mall-kachiguda/buytickets/INMH",
+    "screens": []
+  },
+  {
+    "venue_code": "IOMH",
+    "name": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
+    "slug": "inox-odeon-4k-laser-atmos-dts-x-rtc-x-roads",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/inox-odeon-4k-laser-atmos-dts-x-rtc-x-roads/buytickets/IOMH",
+    "screens": []
+  },
+  {
+    "venue_code": "IPRS",
+    "name": "INOX: Prism Mall, Hyderabad",
+    "slug": "inox-prism-mall-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/inox-prism-mall-hyderabad/buytickets/IPRS",
+    "screens": []
+  },
+  {
+    "venue_code": "IVNM",
+    "name": "INOX: SMR Vinay Metro Mall, Dolby ATMOS: Miyapur",
+    "slug": "inox-smr-vinay-metro-mall-dolby-atmos-miyapur",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/inox-smr-vinay-metro-mall-dolby-atmos-miyapur/buytickets/IVNM",
+    "screens": []
+  },
+  {
+    "venue_code": "ISTN",
+    "name": "INOX: Sattva Necklace Mall, Kavadiguda",
+    "slug": "inox-sattva-necklace-mall-kavadiguda",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/inox-sattva-necklace-mall-kavadiguda/buytickets/ISTN",
+    "screens": []
+  },
+  {
+    "venue_code": "VRKC",
+    "name": "Indra Venkataramana Padmavati Cinema: Kachiguda",
+    "slug": "indra-venkataramana-padmavati-cinema-kachiguda",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/indra-venkataramana-padmavati-cinema-kachiguda/buytickets/VRKC",
+    "screens": []
+  },
+  {
+    "venue_code": "JJPP",
+    "name": "JP Cinemas: Chandanagar",
+    "slug": "jp-cinemas-chandanagar",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/jp-cinemas-chandanagar/buytickets/JJPP",
+    "screens": []
+  },
+  {
+    "venue_code": "KTKT",
+    "name": "Kumar Theatre: Kachiguda",
+    "slug": "kumar-theatre-kachiguda",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/kumar-theatre-kachiguda/buytickets/KTKT",
+    "screens": []
+  },
+  {
+    "venue_code": "LKMT",
+    "name": "Lakshmi Kala Mandir: Alwal",
+    "slug": "lakshmi-kala-mandir-alwal",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/lakshmi-kala-mandir-alwal/buytickets/LKMT",
+    "screens": []
+  },
+  {
+    "venue_code": "SLRT",
+    "name": "Laxmi 70MM A/C LASER DOLBY 7.1: Shamshabad",
+    "slug": "laxmi-70mm-a-c-laser-dolby-7-1-shamshabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/laxmi-70mm-a-c-laser-dolby-7-1-shamshabad/buytickets/SLRT",
+    "screens": []
+  },
+  {
+    "venue_code": "MCKT",
+    "name": "Mahalaxmi Complex: Kothapet",
+    "slug": "mahalaxmi-complex-kothapet",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/mahalaxmi-complex-kothapet/buytickets/MCKT",
+    "screens": []
+  },
+  {
+    "venue_code": "MAHM",
+    "name": "Mallikarjuna 70mm A/C DTS: Kukatpally",
+    "slug": "mallikarjuna-70mm-a-c-dts-kukatpally",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/mallikarjuna-70mm-a-c-dts-kukatpally/buytickets/MAHM",
+    "screens": []
+  },
+  {
+    "venue_code": "MCBH",
+    "name": "Metro Cinema: Bahadurpura",
+    "slug": "metro-cinema-bahadurpura",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/metro-cinema-bahadurpura/buytickets/MCBH",
+    "screens": []
+  },
+  {
+    "venue_code": "MRAA",
+    "name": "Miraj Cinemas: A2A Central Mall, Balanagar",
+    "slug": "miraj-cinemas-a2a-central-mall-balanagar",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/miraj-cinemas-a2a-central-mall-balanagar/buytickets/MRAA",
+    "screens": []
+  },
+  {
+    "venue_code": "MRAD",
+    "name": "Miraj Cinemas: Anand Mall and Movies, Narsingi",
+    "slug": "miraj-cinemas-anand-mall-and-movies-narsingi",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/miraj-cinemas-anand-mall-and-movies-narsingi/buytickets/MRAD",
+    "screens": []
+  },
+  {
+    "venue_code": "MMCA",
+    "name": "Miraj Cinemas: CineTown, Miyapur",
+    "slug": "miraj-cinemas-cinetown-miyapur",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/miraj-cinemas-cinetown-miyapur/buytickets/MMCA",
+    "screens": []
+  },
+  {
+    "venue_code": "MRGT",
+    "name": "Miraj Cinemas: Geeta, Chandanagar",
+    "slug": "miraj-cinemas-geeta-chandanagar",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/miraj-cinemas-geeta-chandanagar/buytickets/MRGT",
+    "screens": []
+  },
+  {
+    "venue_code": "MRRG",
+    "name": "Miraj Cinemas: Raghavendra, Malkajgiri",
+    "slug": "miraj-cinemas-raghavendra-malkajgiri",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/miraj-cinemas-raghavendra-malkajgiri/buytickets/MRRG",
+    "screens": []
+  },
+  {
+    "venue_code": "MCSS",
+    "name": "Miraj Cinemas: Shalini Shivani, Kothapet",
+    "slug": "miraj-cinemas-shalini-shivani-kothapet",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/miraj-cinemas-shalini-shivani-kothapet/buytickets/MCSS",
+    "screens": []
+  },
+  {
+    "venue_code": "MMAH",
+    "name": "MovieMax: AMR, ECIL Secunderabad",
+    "slug": "moviemax-amr-ecil-secunderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/moviemax-amr-ecil-secunderabad/buytickets/MMAH",
+    "screens": []
+  },
+  {
+    "venue_code": "PSMJ",
+    "name": "Movietime Cinemas: SKY Mall, Erragadda X Road",
+    "slug": "movietime-cinemas-sky-mall-erragadda-x-road",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/movietime-cinemas-sky-mall-erragadda-x-road/buytickets/PSMJ",
+    "screens": []
+  },
+  {
+    "venue_code": "PVHM",
+    "name": "PVR ICON: Hitech, Madhapur, Hyderabad",
+    "slug": "pvr-icon-hitech-madhapur-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/pvr-icon-hitech-madhapur-hyderabad/buytickets/PVHM",
+    "screens": []
+  },
+  {
+    "venue_code": "ILKS",
+    "name": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
+    "slug": "pvr-lakeshore-pxl-4k-laser-atmos-dts-x-y-junction",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/pvr-lakeshore-pxl-4k-laser-atmos-dts-x-y-junction/buytickets/ILKS",
+    "screens": []
+  },
+  {
+    "venue_code": "PIIC",
+    "name": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
+    "slug": "pvr-superplex-inorbit-luxe-pxl-4dx-cyberabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/pvr-superplex-inorbit-luxe-pxl-4dx-cyberabad/buytickets/PIIC",
+    "screens": []
+  },
+  {
+    "venue_code": "PVTS",
+    "name": "PVR: Atrium Gachibowli, Hyderabad",
+    "slug": "pvr-atrium-gachibowli-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/pvr-atrium-gachibowli-hyderabad/buytickets/PVTS",
+    "screens": []
+  },
+  {
+    "venue_code": "PVYH",
+    "name": "PVR: Central Mall, Panjagutta",
+    "slug": "pvr-central-mall-panjagutta",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/pvr-central-mall-panjagutta/buytickets/PVYH",
+    "screens": []
+  },
+  {
+    "venue_code": "PRHC",
+    "name": "PVR: HSR ARC Hyderabad",
+    "slug": "pvr-hsr-arc-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/pvr-hsr-arc-hyderabad/buytickets/PRHC",
+    "screens": []
+  },
+  {
+    "venue_code": "PIMH",
+    "name": "PVR: Irrum Manzil, Hyderabad",
+    "slug": "pvr-irrum-manzil-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/pvr-irrum-manzil-hyderabad/buytickets/PIMH",
+    "screens": []
+  },
+  {
+    "venue_code": "PVUM",
+    "name": "PVR: Musarambagh, Hyderabad",
+    "slug": "pvr-musarambagh-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/pvr-musarambagh-hyderabad/buytickets/PVUM",
+    "screens": []
+  },
+  {
+    "venue_code": "PNNG",
+    "name": "PVR: Next Galleria Mall, Panjagutta",
+    "slug": "pvr-next-galleria-mall-panjagutta",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/pvr-next-galleria-mall-panjagutta/buytickets/PNNG",
+    "screens": []
+  },
+  {
+    "venue_code": "PVFS",
+    "name": "PVR: Nexus Mall Kukatpally, Hyderabad",
+    "slug": "pvr-nexus-mall-kukatpally-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/pvr-nexus-mall-kukatpally-hyderabad/buytickets/PVFS",
+    "screens": []
+  },
+  {
+    "venue_code": "PVTP",
+    "name": "PVR: Preston, Gachibowli Hyderabad",
+    "slug": "pvr-preston-gachibowli-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/pvr-preston-gachibowli-hyderabad/buytickets/PVTP",
+    "screens": []
+  },
+  {
+    "venue_code": "PRCX",
+    "name": "PVR: RK Cineplex, Hyderabad",
+    "slug": "pvr-rk-cineplex-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/pvr-rk-cineplex-hyderabad/buytickets/PRCX",
+    "screens": []
+  },
+  {
+    "venue_code": "MTHY",
+    "name": "Platinum Movietime Cinema: Gachibowli SLN Terminus",
+    "slug": "platinum-movietime-cinema-gachibowli-sln-terminus",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/platinum-movietime-cinema-gachibowli-sln-terminus/buytickets/MTHY",
+    "screens": []
+  },
+  {
+    "venue_code": "PRHN",
+    "name": "Prasads Multiplex: Hyderabad",
+    "slug": "prasads-multiplex-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/prasads-multiplex-hyderabad/buytickets/PRHN",
+    "screens": [
+      {
+        "screen_name": "SCREEN 1",
+        "tier": "Normal"
+      },
+      {
+        "screen_name": "SCREEN 2",
+        "tier": "Normal"
+      },
+      {
+        "screen_name": "SCREEN 3",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 4",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "SCREEN 5",
+        "tier": "Normal"
+      },
+      {
+        "screen_name": "SCREEN 6",
+        "tier": "Premium"
+      },
+      {
+        "screen_name": "Standard",
+        "tier": "Normal"
+      }
+    ]
+  },
+  {
+    "venue_code": "PRCS",
+    "name": "Prashant Cinema: Secunderabad (Newly Renovated)",
+    "slug": "prashant-cinema-secunderabad-newly-renovated",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/prashant-cinema-secunderabad-newly-renovated/buytickets/PRCS",
+    "screens": []
+  },
+  {
+    "venue_code": "RCNH",
+    "name": "ROONGTA CINEMAS: NOVUM, NAMPALLY",
+    "slug": "roongta-cinemas-novum-nampally",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/roongta-cinemas-novum-nampally/buytickets/RCNH",
+    "screens": []
+  },
+  {
+    "venue_code": "RKMH",
+    "name": "Rama Krishna 70mm: Abids",
+    "slug": "rama-krishna-70mm-abids",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/rama-krishna-70mm-abids/buytickets/RKMH",
+    "screens": []
+  },
+  {
+    "venue_code": "RMKN",
+    "name": "Ramakrishna 35mm: Abids",
+    "slug": "ramakrishna-35mm-abids",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/ramakrishna-35mm-abids/buytickets/RMKN",
+    "screens": []
+  },
+  {
+    "venue_code": "SRCM",
+    "name": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
+    "slug": "sai-ranga70mm-4klaser-dolby71-aircooled-miyapur",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/sai-ranga70mm-4klaser-dolby71-aircooled-miyapur/buytickets/SRCM",
+    "screens": []
+  },
+  {
+    "venue_code": "SNDY",
+    "name": "Sandhya 35mm 4k Laser & Dolby Atmos: RTC X Roads",
+    "slug": "sandhya-35mm-4k-laser-dolby-atmos-rtc-x-roads",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/sandhya-35mm-4k-laser-dolby-atmos-rtc-x-roads/buytickets/SNDY",
+    "screens": []
+  },
+  {
+    "venue_code": "SMMR",
+    "name": "Sandhya 70MM 4K Dolby Atmos: RTC X Roads",
+    "slug": "sandhya-70mm-4k-dolby-atmos-rtc-x-roads",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/sandhya-70mm-4k-dolby-atmos-rtc-x-roads/buytickets/SMMR",
+    "screens": []
+  },
+  {
+    "venue_code": "SNIB",
+    "name": "Santosh Theatre: Ibrahimpatnam",
+    "slug": "santosh-theatre-ibrahimpatnam",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/santosh-theatre-ibrahimpatnam/buytickets/SNIB",
+    "screens": []
+  },
+  {
+    "venue_code": "SART",
+    "name": "Saptagiri 70MM 4K & Dolby Digital: RTC X Roads",
+    "slug": "saptagiri-70mm-4k-dolby-digital-rtc-x-roads",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/saptagiri-70mm-4k-dolby-digital-rtc-x-roads/buytickets/SART",
+    "screens": []
+  },
+  {
+    "venue_code": "SRCA",
+    "name": "Sree Ramana 70MM 4K Laser & Dolby 7.1: Amberpet",
+    "slug": "sree-ramana-70mm-4k-laser-dolby-7-1-amberpet",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/sree-ramana-70mm-4k-laser-dolby-7-1-amberpet/buytickets/SRCA",
+    "screens": []
+  },
+  {
+    "venue_code": "SRCH",
+    "name": "Sree Ramana Gold 4K & Dolby 7.1: Amberpet",
+    "slug": "sree-ramana-gold-4k-dolby-7-1-amberpet",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/sree-ramana-gold-4k-dolby-7-1-amberpet/buytickets/SRCH",
+    "screens": []
+  },
+  {
+    "venue_code": "SRMO",
+    "name": "Sree Ramulu 70mm 4K Laser: Moosapet",
+    "slug": "sree-ramulu-70mm-4k-laser-moosapet",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/sree-ramulu-70mm-4k-laser-moosapet/buytickets/SRMO",
+    "screens": []
+  },
+  {
+    "venue_code": "SSRJ",
+    "name": "Sree Sai Raja Theatre: Musheerabad",
+    "slug": "sree-sai-raja-theatre-musheerabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/sree-sai-raja-theatre-musheerabad/buytickets/SSRJ",
+    "screens": []
+  },
+  {
+    "venue_code": "SRKR",
+    "name": "Sri Krishna 70MM: Uppal",
+    "slug": "sri-krishna-70mm-uppal",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/sri-krishna-70mm-uppal/buytickets/SRKR",
+    "screens": []
+  },
+  {
+    "venue_code": "SKTA",
+    "name": "Sri Krishna Theatre: Aliabad (Shameerpet)",
+    "slug": "sri-krishna-theatre-aliabad-shameerpet",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/sri-krishna-theatre-aliabad-shameerpet/buytickets/SKTA",
+    "screens": []
+  },
+  {
+    "venue_code": "SSRM",
+    "name": "Sri Sai Ram 70mm A/C 4k RGB Dolby 7.1:Malkajgiri",
+    "slug": "sri-sai-ram-70mm-a-c-4k-rgb-dolby-7-1-malkajgiri",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/sri-sai-ram-70mm-a-c-4k-rgb-dolby-7-1-malkajgiri/buytickets/SSRM",
+    "screens": []
+  },
+  {
+    "venue_code": "SUDA",
+    "name": "Sudarshan 35MM 4k Laser & Dolby Atmos: RTC X Roads",
+    "slug": "sudarshan-35mm-4k-laser-dolby-atmos-rtc-x-roads",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/sudarshan-35mm-4k-laser-dolby-atmos-rtc-x-roads/buytickets/SUDA",
+    "screens": [
+      {
+        "screen_name": "4K DOLBY ATMOS",
+        "tier": "Premium"
+      }
+    ]
+  },
+  {
+    "venue_code": "SCVM",
+    "name": "Sushma 2K Dolby Digital Cinema: Vanasthalipuram",
+    "slug": "sushma-2k-dolby-digital-cinema-vanasthalipuram",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/sushma-2k-dolby-digital-cinema-vanasthalipuram/buytickets/SCVM",
+    "screens": []
+  },
+  {
+    "venue_code": "TVHY",
+    "name": "Tivoli Cinemas: Secunderabad",
+    "slug": "tivoli-cinemas-secunderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/tivoli-cinemas-secunderabad/buytickets/TVHY",
+    "screens": [
+      {
+        "screen_name": "DOLBY 7.1 EXTREME",
+        "tier": "Normal"
+      }
+    ]
+  },
+  {
+    "venue_code": "UKCC",
+    "name": "UK Cineplex: Nacharam, Hyderabad",
+    "slug": "uk-cineplex-nacharam-hyderabad",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/uk-cineplex-nacharam-hyderabad/buytickets/UKCC",
+    "screens": []
+  },
+  {
+    "venue_code": "SCHC",
+    "name": "VLS Sridevi 2K A/C Dts: Chilakalguda",
+    "slug": "vls-sridevi-2k-a-c-dts-chilakalguda",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/vls-sridevi-2k-a-c-dts-chilakalguda/buytickets/SCHC",
+    "screens": []
+  },
+  {
+    "venue_code": "VTRB",
+    "name": "Vijetha 70MM 4k Atmos: Borabanda",
+    "slug": "vijetha-70mm-4k-atmos-borabanda",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/vijetha-70mm-4k-atmos-borabanda/buytickets/VTRB",
+    "screens": []
+  },
+  {
+    "venue_code": "VAJA",
+    "name": "Vyjayanthi Cinema A/C 4K Laser Dolby 7.1: Nacharam",
+    "slug": "vyjayanthi-cinema-a-c-4k-laser-dolby-7-1-nacharam",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/vyjayanthi-cinema-a-c-4k-laser-dolby-7-1-nacharam/buytickets/VAJA",
+    "screens": []
+  },
+  {
+    "venue_code": "YAKT",
+    "name": "Yakut Mahal Theater: Yakutpura",
+    "slug": "yakut-mahal-theater-yakutpura",
+    "url": "https://in.bookmyshow.com/cinemas/hyderabad/yakut-mahal-theater-yakutpura/buytickets/YAKT",
+    "screens": []
+  }
+]

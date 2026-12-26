@@ -1,0 +1,35 @@
+# Local databases, logs, and runtime state (contain tokens/cookies/watch history)
+*.db
+*.db-wal
+*.db-shm
+data/monitor.db
+data/monitor.db-wal
+data/monitor.db-shm
+data/*.log
+data/debug_*.html
+
+# Local backup copies
+* - Copy.*
+
+# Environment & secrets
+.env
+.env.*
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Android local config & signing artifacts
+android/**/*.jks
+android/**/*.keystore
+android/**/local.properties
+android/*.idsig
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

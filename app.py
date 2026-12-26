@@ -966,8 +966,8 @@ class MonitorEngine:
 
     def send_test_telegram(self) -> Dict[str, Any]:
         settings = self.db.get_settings()
-        title = "SHOWTIME DROP ALERTS (Test)"
-        body = "Showtime Drop Alerts is live! Monitoring Hyderabad theatres & premium screens."
+        title = "BMS Ticket Monitor (Test)"
+        body = "BMS Ticket Monitor is live! Monitoring theatres & premium screens."
         ok, info = send_telegram_message(
             bot_token=settings.get("telegram_bot_token", ""),
             chat_id=settings.get("telegram_chat_id", ""),
